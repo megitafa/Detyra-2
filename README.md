@@ -8,6 +8,7 @@ Qëllimi i detyrës është të analizohet vlerësimi online i një klienti për
 2. Komenti i analizuar (Review)
 
 “The food we ordered came out at once, with everyone passing dishes to the ends of the table to ensure each of us was able to try everything we ordered. The most memorable dishes were ravioli with spinach and cheese, linguine with seafood, and veal marsala. The restaurant gets very busy on weekends, so the service is slower at that time. When the restaurant is fully occupied, the noise level can be high. Outdoor dining is available during the warmer months but will be too cold to enjoy in winter. I personally would only come here for special occasions or a holiday because it’s quite expensive. There is free parking on Sundays and holidays. I recommend making reservations or arriving at the restaurant before it opens so you don’t have to wait.”
+
 3. Analiza e sentimentit sipas aspekteve
 
 Cilësia e ushqimit — Shumë pozitiv: Ushqimi doli njëkohësisht; pjatat më të veçanta ishin ravioli me spinaq dhe djathë, linguine me fruta deti dhe viçi marsala.
@@ -19,8 +20,9 @@ Komoditeti dhe parkimi — Neutral / Këshillues: Ka parkim falas të dielave dh
 
 4. Përgjigjet e pyetjeve të projektit
 
-1. Si e ka vlerësuar analiza e sentimentit këtë koment? A është përshtypja e përgjithshme pozitive, negative apo diku në mes?
+1.Si e ka vlerësuar analiza e sentimentit këtë koment? A është përshtypja e përgjithshme pozitive, negative apo diku në mes?
 Përfundimi është se përshtypja e përgjithshme është diku në mes (e përzier, duke anuar lehtë nga pozitive). Klienti e pëlqen shumë ushqimin dhe e rekomandon në mënyrë të tërthortë restorantin, por vë në dukje pengesa logjistike dhe financiare.
+
 Sinjalet pozitive:
 
 Ushqimi cilësor dhe i shijshëm (ravioli, linguine, viçi marsala).
