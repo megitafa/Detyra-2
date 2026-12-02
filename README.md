@@ -4,7 +4,9 @@ Analiza e Sentimentit për Përvojën e Klientëve në Restorantin Italian
 1. Objektivi i detyrës
 
 Qëllimi i detyrës është të analizohet vlerësimi online i një klienti për një restorant italian me ndihmën e AI-së, për të identifikuar pikat e forta, faktorët që ulin kënaqësinë dhe ndryshimet që mund të tërheqin më shumë klientë.
+
 2. Komenti i analizuar (Review)
+
 “The food we ordered came out at once, with everyone passing dishes to the ends of the table to ensure each of us was able to try everything we ordered. The most memorable dishes were ravioli with spinach and cheese, linguine with seafood, and veal marsala. The restaurant gets very busy on weekends, so the service is slower at that time. When the restaurant is fully occupied, the noise level can be high. Outdoor dining is available during the warmer months but will be too cold to enjoy in winter. I personally would only come here for special occasions or a holiday because it’s quite expensive. There is free parking on Sundays and holidays. I recommend making reservations or arriving at the restaurant before it opens so you don’t have to wait.”
 3. Analiza e sentimentit sipas aspekteve
 
